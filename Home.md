@@ -14,10 +14,15 @@ DRY - Don't Repeat Yourself, não se repita, Esse conceito criado pelo Robert, b
 Sabemos que os testes são uma parte muito importante do software, um verdadeiro código limpo só acontece quando há a validação limpa desse código, para isso devemos seguir um conjunto de regras, o FIRST (Fast, Indepedent, Repeatable, Self-validation, Timely):
 
 •Rapidez - os testes devem ser rápidos para que possam ser executados diversas vezes.
-•Independência - quando testes são dependentes, uma falha pode causar um efeito dominó dificultando a análise individual
+
+•Independência - quando testes são dependentes, uma falha pode causar um efeito dominó dificultando a análise individual.
+
 •Repetitividade - deve ser possível repetir o teste em qualquer ambiente.
+
 •Auto Validação - bons testes possuem como resultado respostas do tipo “verdadeiro” ou “falso”. Caso contrário, a falha pode se tornar subjetiva.
+
 •Pontualidade - os testes precisam ser escritos antes do código de produção, onde os testes serão aplicados. Caso contrário, o código pode ficar complexo demais para ser testado ou até pode ser que o código não possa ser testado.
+
 
 5.Refatoração
 Uma das coisas mais importantes para o código é a refatoração, ela deve ser constante, a medida que o tempo passa, o código se torna mais complexo e mais complicado de refatorar. Pensamentos de que refatorar é perda de tempo ou de que não devemos mexer no que está certo são falaciosos, porem devemos usar essa prática com muito cuidado para não se estragar o código ou deixá-lo pior
